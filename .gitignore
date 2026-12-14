@@ -15,3 +15,6 @@ dist
 !.vscode/extensions.json
 .vercel
 .uploads
+
+tsconfig.tsbuildinfo
+*.tsbuildinfo
